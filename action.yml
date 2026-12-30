@@ -1,0 +1,30 @@
+name: QuotaSeal
+description: Comments on pull requests with leaked keys, exposed ports, missing LLM budget caps and upcoming price changes.
+author: QuotaSeal
+branding:
+  icon: shield
+  color: green
+inputs:
+  dir:
+    description: Folder to scan.
+    default: .
+  usage:
+    description: LLM usage export (CSV, JSON or JSON Lines) to audit in the same run.
+    default: ""
+  fail-on:
+    description: Fail the job at this severity or above (low, medium, high, critical), or never.
+    default: never
+  comment:
+    description: When to comment on the pull request (always, on-findings, never). The job summary is always written.
+    default: always
+  github-token:
+    description: Used for one thing, writing the pull request comment.
+    default: ${{ github.token }}
+outputs:
+  score:
+    description: Score out of 100, empty when there was nothing to check.
+  findings:
+    description: Number of findings.
+runs:
+  using: node24
+  main: action/index.mjs

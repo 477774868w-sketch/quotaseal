@@ -1,0 +1,42 @@
+{
+  "name": "quotaseal",
+  "version": "1.0.0",
+  "description": "Finds LLM price cliffs, runaway agents, clear-text API keys and exposed ports. Local, read-only, zero dependencies.",
+  "type": "module",
+  "bin": {
+    "quotaseal": "bin/quotaseal.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node bin/quotaseal.mjs --demo",
+    "sync": "node scripts/sync.mjs",
+    "prepublishOnly": "node --test"
+  },
+  "keywords": [
+    "llm",
+    "finops",
+    "cost",
+    "mcp",
+    "ai-agents",
+    "security",
+    "claude",
+    "openai",
+    "gemini",
+    "litellm"
+  ],
+  "homepage": "https://tokenguard-mcp.fhn82tjsds.workers.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/477774868w-sketch/quotaseal.git"
+  },
+  "bugs": "https://github.com/477774868w-sketch/quotaseal/issues",
+  "license": "MIT"
+}

@@ -1,0 +1,10 @@
+node_modules/
+*.log
+.env
+.env.*
+!.env.example
+*.tgz
+
+# Launch notes and the generator script stay on your machine.
+LISTINGS.md
+setup_public.sh
